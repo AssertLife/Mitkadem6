@@ -1,0 +1,16 @@
+{
+  "name": "week6-webserver",
+  "version": "1.0.0",
+  "description": "Week 6 - Web Server Exercise",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
